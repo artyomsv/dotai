@@ -1,9 +1,13 @@
-# Claude Code: <path in this repo>  <link to create>
-# A folder listed here is owned by dotai as a whole. For a folder the tool also writes into
-# (like ~/.claude/skills), list each subfolder instead.
-claude/agents          ~/.claude/agents
-claude/commands        ~/.claude/commands
-claude/rules           ~/.claude/rules
-claude/hooks           ~/.claude/hooks
-claude/output-styles   ~/.claude/output-styles
-shared/skills/pr-review  ~/.claude/skills/pr-review
+# Claude Code: <path in repo>  <link to create>  [files] [scoped]
+#
+# scoped: only on a machine without ~/.config/dotai/projects. On a machine that has it (one with
+# work repositories too), these go into the listed personal projects through claude.project, and
+# nothing agentic sits under ~/.claude, which Claude Code reads in every project.
+claude/agents            ~/.claude/agents            scoped
+claude/commands          ~/.claude/commands          scoped
+claude/rules             ~/.claude/rules             scoped
+shared/skills/pr-review  ~/.claude/skills/pr-review  scoped
+# Always global: a hook runs only when a settings file names it, and ~/.claude/settings.json
+# runs block-git-identity-override.sh in every project on purpose. Output styles carry no rules.
+claude/hooks             ~/.claude/hooks
+claude/output-styles     ~/.claude/output-styles

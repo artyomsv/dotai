@@ -1,0 +1,11 @@
+# Claude Code, per project listed in ~/.config/dotai/projects: <path in repo>  <target in project>  [files]
+#
+# Claude Code reads .claude/ from the working directory up to the repository root and never above
+# it, so each project gets its own links. Rules and agents land in a dotai/ subfolder next to the
+# project's own files as hard links ("files"): Claude Code ignores symbolic links there (checked
+# 2026-11-02). Commands in a subfolder are namespaced: /dotai:review-all. The installer adds every
+# link to the repository's .git/info/exclude.
+claude/rules             .claude/rules/dotai       files
+claude/agents            .claude/agents/dotai      files
+claude/commands          .claude/commands/dotai
+shared/skills/pr-review  .claude/skills/pr-review
