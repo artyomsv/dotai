@@ -25,7 +25,7 @@ Format:
 - Blank line between subject and body
 - Body wraps at 72 characters — explain "why", not "what"
 - Breaking changes: `feat!: description` or `BREAKING CHANGE:` footer
-- Reference issues with `Ref #42` — never a closing keyword (`Closes`, `Fixes`,
+- Reference issues with `Ref owner/repo#42`, always the full form (`issue-references.md`) — never a closing keyword (`Closes`, `Fixes`,
   `Resolves`), and never the pull request sidebar **Development** panel. A merged pull
   request is not finished work; a human closes the issue after testing.
 
